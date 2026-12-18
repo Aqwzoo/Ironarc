@@ -1,5 +1,4 @@
-# Ironarc
-# IronArc — 240 Hz Active-Ragdoll Physics Dueler
+# IronArc — 
 
 A high-skill, clean-scoring 2D articulated physics dueler written in **C++20 + Raylib** with zero external dependencies beyond Raylib itself.
 
